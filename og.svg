@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#14110F"/>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <defs>
+    <radialGradient id="g" cx="78%" cy="12%" r="80%">
+      <stop offset="0%" stop-color="#FF5A1F" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#14110F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <text x="80" y="150" font-family="Arial, sans-serif" font-size="28" fill="#FFB020" font-weight="800" letter-spacing="5">ШАBOX · ИНТЕРАКТИВНАЯ ПРЕЗЕНТАЦИЯ</text>
+  <text x="80" y="290" font-family="Arial, sans-serif" font-size="86" fill="#F7EFE3" font-weight="800">Шашлык там,</text>
+  <text x="80" y="388" font-family="Arial, sans-serif" font-size="86" fill="#FF5A1F" font-weight="800">где вы захотите</text>
+  <text x="80" y="470" font-family="Arial, sans-serif" font-size="30" fill="#A89C8E">Готовый набор: мясо · мангал · угли · соусы — уже внутри</text>
+</svg>
